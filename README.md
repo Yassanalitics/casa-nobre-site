@@ -1,261 +1,75 @@
 # Casa Nobre — Colchões & Estofados
 
-Site institucional e comercial da loja **Casa Nobre Colchões & Estofados**.
+## Sobre o projeto
 
-Desenvolvido com **React + Vite**, focado em simplicidade, elegância e facilidade de manutenção. O cliente navega pelo catálogo, adiciona produtos ao carrinho e finaliza o pedido diretamente pelo **WhatsApp**.
+O **Casa Nobre — Colchões & Estofados** é um projeto de desenvolvimento web criado para apresentar os produtos da loja de forma moderna, organizada e intuitiva.
 
----
+O site funciona como um catálogo digital, permitindo que os clientes conheçam os produtos disponíveis, visualizem suas informações e adicionem itens ao carrinho. Para finalizar a compra, o cliente é direcionado ao WhatsApp, onde pode conversar diretamente com um vendedor e concluir o atendimento.
 
-## 📁 Estrutura do projeto
+O projeto foi desenvolvido com foco na experiência do usuário, na organização do código e na facilidade de manutenção, permitindo atualizar produtos, imagens e informações da loja de maneira prática.
 
-```
-casa-nobre-site/
-├── public/
-│   ├── images/
-│   │   ├── logo-casa-nobre.png      ← Logo oficial
-│   │   ├── banners/                 ← Banners da home
-│   │   ├── produtos/                ← Fotos dos produtos
-│   │   └── categorias/              ← Imagens das categorias
-│   └── favicon.svg
-│
-├── src/
-│   ├── components/                  ← Componentes reutilizáveis
-│   │   ├── Header.jsx
-│   │   ├── Footer.jsx
-│   │   ├── ProductCard.jsx
-│   │   ├── CartItem.jsx
-│   │   └── WhatsAppButton.jsx
-│   │
-│   ├── pages/                       ← Páginas do site
-│   │   ├── Home.jsx
-│   │   ├── Catalogo.jsx
-│   │   └── Carrinho.jsx
-│   │
-│   ├── catalogo/                    ← Dados dos produtos
-│   │   ├── produtos.js              ← Cadastro de produtos (edite aqui!)
-│   │   └── categorias.js
-│   │
-│   ├── context/
-│   │   └── CartContext.jsx          ← Estado global do carrinho
-│   │
-│   ├── data/
-│   │   └── loja.js                  ← Dados da loja (endereço, WhatsApp...)
-│   │
-│   ├── styles/                      ← CSS organizado por área
-│   │   ├── global.css
-│   │   ├── header.css
-│   │   ├── home.css
-│   │   ├── catalogo.css
-│   │   ├── carrinho.css
-│   │   └── components.css
-│   │
-│   ├── utils/
-│   │   └── whatsapp.js              ← Geração do link do WhatsApp
-│   │
-│   ├── App.jsx
-│   └── main.jsx
-│
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-```
+## Funcionalidades
 
----
+- Página inicial com apresentação da loja.
+- Catálogo de produtos organizado por categorias.
+- Exibição de imagens e informações dos produtos.
+- Carrinho de compras.
+- Notificação visual ao adicionar produtos ao carrinho.
+- Finalização do pedido pelo WhatsApp.
+- Organização dos produtos em arquivos próprios para facilitar atualizações.
 
-## 🚀 Como executar o projeto localmente
+## Tecnologias utilizadas
 
-1. **Instale as dependências** (na pasta do projeto):
+- **React** — construção da interface.
+- **Vite** — ambiente de desenvolvimento e build.
+- **JavaScript** — lógica e funcionalidades.
+- **CSS** — estilização e responsividade.
+- **React Router** — navegação entre páginas.
 
-```bash
-npm install
-```
+## Organização do projeto
 
-2. **Inicie o servidor de desenvolvimento**:
+O projeto está estruturado em pastas para facilitar a compreensão e manutenção do código:
 
-```bash
-npm run dev
-```
+- `src/components/` — componentes reutilizáveis da interface.
+- `src/pages/` — páginas do site.
+- `src/context/` — gerenciamento do estado compartilhado, como o carrinho.
+- `src/catalogo/` — informações e cadastro dos produtos.
+- `public/` — arquivos estáticos, incluindo imagens utilizadas no site.
 
-3. Abra o endereço que aparecer no terminal (geralmente `http://localhost:5173`).
+## Como executar o projeto
 
-4. Para gerar a versão de produção:
+É necessário ter o Node.js e o npm instalados.
 
-```bash
-npm run build
-```
+1. Clone este repositório:
 
-Os arquivos finais ficam na pasta `dist/`.
+   ```bash
+   git clone https://github.com/SEU-USUARIO/casa-nobre-site.git
+   ```
+
+2. Acesse a pasta do projeto:
+
+   ```bash
+   cd casa-nobre-site
+   ```
+
+3. Instale as dependências:
+
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Acesse o endereço exibido no terminal, geralmente `http://localhost:5173`.
+
+## Personalização
+
+As informações dos produtos, imagens, textos e dados de contato podem ser atualizados nos arquivos correspondentes do projeto. Consulte os comentários no código para identificar os locais destinados à edição.
 
 ---
 
-## ✏️ Como personalizar a loja
-
-### 1. Dados da loja (endereço, telefone, WhatsApp)
-
-Edite o arquivo:
-
-```
-src/data/loja.js
-```
-
-Altere os campos marcados com `// <-- ALTERE AQUI`.
-
-**Importante sobre o WhatsApp:**  
-O campo `whatsapp` deve conter **somente números**, com código do país e DDD.  
-Exemplo para São Paulo: `5511999999999`
-
-### 2. Adicionar ou editar produtos
-
-Edite o arquivo:
-
-```
-src/catalogo/produtos.js
-```
-
-Cada produto é um objeto com:
-
-- `id` — número único
-- `nome` — nome do produto
-- `descricao` — texto resumido
-- `preco` — número (use ponto para centavos: `1299.90`)
-- `categoria` — deve bater com as categorias existentes
-- `imagem` — caminho a partir de `/images/produtos/...`
-- `destaque` — `true` para aparecer na Home
-
-**Exemplo de novo produto:**
-
-```js
-{
-  id: 7,
-  nome: "Novo Produto",
-  descricao: "Descrição aqui.",
-  preco: 999.90,
-  categoria: "Colchões",
-  imagem: "/images/produtos/meu-produto.jpg",
-  destaque: false,
-}
-```
-
-### 3. Trocar as imagens
-
-1. Coloque as fotos reais dentro de:
-   - `public/images/produtos/` → fotos dos produtos
-   - `public/images/banners/` → banner da home
-   - `public/images/categorias/` → imagens das categorias
-2. Atualize o caminho no arquivo correspondente (`produtos.js`, etc.).
-
-**Dica:** Prefira nomes sem acentos e espaços (ex: `colchao-casal.jpg`).
-
-A logo oficial já está em:
-
-```
-public/images/logo-casa-nobre.png
-```
-
-### 4. Categorias
-
-Edite `src/catalogo/categorias.js` se quiser adicionar ou remover categorias.
-
----
-
-## 🛒 Como funciona o carrinho
-
-- O estado do carrinho é gerenciado pelo **React Context** (`CartContext.jsx`).
-- Os itens ficam salvos no **localStorage**, então o carrinho não some ao atualizar a página.
-- Na página do Carrinho o cliente pode alterar quantidades, remover itens e finalizar.
-
-### Finalização pelo WhatsApp
-
-Ao clicar em **Finalizar pedido pelo WhatsApp**, o site gera automaticamente uma mensagem com:
-
-- Nome de cada produto
-- Quantidade
-- Preço unitário e subtotal
-- Valor total do pedido
-
-O link abre o WhatsApp Web / App em uma nova aba.
-
-A lógica está em `src/utils/whatsapp.js`.
-
----
-
-## 🎨 Identidade visual
-
-- **Azul-marinho principal:** `#061E49`
-- **Branco:** `#FFFFFF`
-- Tipografia elegante (Georgia para títulos + system-ui para textos)
-- Layout limpo, responsivo e sofisticado
-
----
-
-## 📱 Responsividade
-
-O site funciona bem em:
-
-- Computadores
-- Tablets
-- Celulares (menu hamburger no mobile)
-
----
-
-## 🌐 Publicar o site
-
-### GitHub Pages
-
-1. Faça o build:
-
-```bash
-npm run build
-```
-
-2. A pasta `dist/` contém os arquivos estáticos.
-
-3. No `vite.config.js` você pode definir a base se o repositório não for a raiz:
-
-```js
-export default defineConfig({
-  plugins: [react()],
-  base: '/nome-do-repositorio/',   // se necessário
-})
-```
-
-4. Publique a pasta `dist/` no GitHub Pages (ou use a action `peaceiris/actions-gh-pages`).
-
-### Outras hospedagens estáticas
-
-Qualquer serviço que sirva arquivos estáticos funciona:
-
-- Netlify
-- Vercel
-- Cloudflare Pages
-- Firebase Hosting
-
-Basta fazer o deploy da pasta `dist/`.
-
----
-
-## 📝 Observações importantes
-
-- Os produtos e dados da loja atuais são **exemplos**. Substitua pelos dados reais.
-- Não há backend nem pagamento online — o fluxo termina no WhatsApp, onde o vendedor finaliza a venda.
-- O código foi escrito de forma clara, com comentários e nomes em português, para facilitar o aprendizado.
-
----
-
-**Casa Nobre Colchões & Estofados**  
-Conforto, elegância e qualidade para o seu lar.
-
-
-## Personalizar a notificação do carrinho
-
-A notificação de produto adicionado está nestes arquivos:
-
-- `src/components/Toast.jsx`: conteúdo da notificação, texto, botão "Ver carrinho" e comportamento.
-- `src/components/Toast.css`: cores, tamanho, posição, borda, sombra e animação.
-- `src/context/CartContext.jsx`: registra o nome do produto quando ele é adicionado.
-- `src/App.jsx`: exibe a notificação globalmente nas páginas.
-
-No `Toast.css`, procure os comentários `PERSONALIZE AQUI` e `AJUSTES PARA CELULAR`.
-O tempo de exibição é de 3,5 segundos e pode ser alterado em `Toast.jsx`, no valor `3500`
-(tempo em milissegundos).
+Projeto desenvolvido para a **Casa Nobre — Colchões & Estofados**.
