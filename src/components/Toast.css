@@ -1,0 +1,120 @@
+/**
+ * =====================================================
+ * ESTILOS DA NOTIFICAÇÃO TOAST
+ * =====================================================
+ * PERSONALIZE AQUI: cores, tamanho, posição e animação.
+ * =====================================================
+ */
+
+.toast-container {
+  /* POSIÇÃO: top = cima/baixo; right = direita/esquerda */
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 9999;
+
+  animation: toastEntrada 0.35s ease both;
+}
+
+.toast {
+  /* TAMANHO E ESPAÇAMENTO */
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  padding: 18px;
+
+  /* APARÊNCIA DO CARTÃO */
+  background: #ffffff; /* COR DO FUNDO */
+  border: 1px solid #e8eaf0; /* BORDA */
+  border-radius: 14px; /* ARREDONDAMENTO */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* SOMBRA */
+  font-family: inherit;
+}
+
+.toast-icon {
+  /* QUADRADO DO ÍCONE DE SUCESSO */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  background: #061e49; /* AZUL-MARINHO DA CASA NOBRE */
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.toast-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.toast-content strong {
+  /* TÍTULO: "Produto adicionado!" */
+  color: #061e49;
+  font-size: 15px;
+}
+
+.toast-content span {
+  /* NOME DO PRODUTO */
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.toast-link {
+  /* LINK "VER CARRINHO" */
+  margin-top: 8px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #061e49;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.toast-link:hover {
+  text-decoration: underline;
+}
+
+.toast-close {
+  /* BOTÃO X PARA FECHAR */
+  background: none;
+  border: none;
+  color: #9ca3af;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+@keyframes toastEntrada {
+  from {
+    opacity:  0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 480px) {
+  .toast-container {
+    top: 12px;
+    right: 12px;
+    left: 12px;
+  }
+
+  .toast {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

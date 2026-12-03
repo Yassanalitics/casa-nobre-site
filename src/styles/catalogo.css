@@ -1,0 +1,80 @@
+/**
+ * =====================================================
+ * ESTILOS DO CATÁLOGO
+ * =====================================================
+ */
+
+.catalogo {
+  padding: 2.5rem 0 4rem;
+}
+
+.catalogo-header {
+  margin-bottom: 2rem;
+}
+
+.catalogo-filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.filtro-busca {
+  max-width: 400px;
+}
+
+.input-busca {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--cor-cinza);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  transition: border-color var(--transicao);
+}
+
+.input-busca:focus {
+  outline: none;
+  border-color: var(--cor-primaria);
+}
+
+.filtro-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filtro-btn {
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: var(--cor-cinza-claro);
+  color: var(--cor-texto);
+  transition: all var(--transicao);
+  border: 2px solid transparent;
+}
+
+.filtro-btn:hover {
+  background-color: var(--cor-cinza);
+}
+
+.filtro-btn.ativo {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+}
+
+.resultados-info {
+  font-size: 0.9rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 1.5rem;
+}
+
+.sem-resultados {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--cor-texto-suave);
+}
+
+.sem-resultados p {
+  margin-bottom: 1.25rem;
+}
