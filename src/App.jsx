@@ -7,7 +7,7 @@
  * =====================================================
  */
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 import { CartProvider } from "./context/CartContext";
 
@@ -24,7 +24,7 @@ import "./styles/global.css";
 function App() {
   return (
     <CartProvider>
-      <BrowserRouter>
+      <HashRouter>
         <div className="app">
 
           {/* CABEÇALHO DO SITE */}
@@ -55,7 +55,7 @@ function App() {
           <Toast />
 
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </CartProvider>
   );
 }
