@@ -18,9 +18,6 @@
  * =====================================================
  */
 
-// BASE_URL é necessário para o site funcionar no GitHub Pages
-const BASE = import.meta.env.BASE_URL;
-
 export const produtos = [
   {
     id: 1,
@@ -38,7 +35,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM (coloque o arquivo em public/images/produtos/)
-    imagem: `${BASE}images/produtos/cama-box-casal.jpg`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/cama-box-casal.jpg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -59,7 +56,7 @@ export const produtos = [
     categoria: "Sofás",
 
     // CAMINHO DA IMAGEM
-    imagem: `${BASE}images/produtos/sofa-retratil.png`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/sofa-retratil.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -80,7 +77,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM
-    imagem: `${BASE}images/produtos/conj-cama-box.png`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/conj-cama-box.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -101,7 +98,7 @@ export const produtos = [
     categoria: "Cabeceiras",
 
     // CAMINHO DA IMAGEM
-    imagem: `${BASE}images/produtos/cabeceira1.png`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/cabeceira1.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: false,
@@ -122,7 +119,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM
-    imagem: `${BASE}images/produtos/colchao-solteiro.svg`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/colchao-solteiro.svg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: false,
@@ -143,10 +140,9 @@ export const produtos = [
     categoria: "Sofás",
 
     // CAMINHO DA IMAGEM
-    imagem: `${BASE}images/produtos/sofa-canto.svg`,
+    imagem: `${import.meta.env.BASE_URL}/images/produtos/sofa-canto.svg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
   },
 ];
-
