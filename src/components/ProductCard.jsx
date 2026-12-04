@@ -30,7 +30,7 @@ export default function ProductCard({ produto }) {
           alt={produto.nome}
           loading="lazy"
           onError={(e) => {
-            e.target.src = "/images/produtos/placeholder.svg";
+            e.target.src = "/casa-nobre-site/images/produtos/placeholder.svg";
           }}
         />
       </div>

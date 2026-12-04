@@ -8,6 +8,9 @@
  * =====================================================
  */
 
+// BASE_URL é necessário para o site funcionar no GitHub Pages
+const BASE = import.meta.env.BASE_URL;
+
 export const categorias = [
   {
     id: "todos",
@@ -18,25 +21,25 @@ export const categorias = [
     id: "colchoes",
     nome: "Colchões",
     slug: "colchoes",
-    imagem: "/images/categorias/colchoes.png",
+    imagem: `${BASE}images/categorias/colchoes.png`,
   },
   {
     id: "sofas",
     nome: "Sofás",
     slug: "sofas",
-    imagem: "/images/categorias/sofas.png",
+    imagem: `${BASE}images/categorias/sofas.png`,
   },
   {
     id: "Roupeiros",
     nome: "Roupeiros",
     slug: "Roupeiros",
-    imagem: "/images/categorias/roupeiro1.png",
+    imagem: `${BASE}images/categorias/roupeiro1.png`,
   },
   {
     id: "cabeceiras",
     nome: "Cabeceiras",
     slug: "cabeceiras",
-    imagem: "/images/categorias/cabeceiras.png",
+    imagem: `${BASE}images/categorias/cabeceiras.png`,
   },
   {
     id: "outros",
@@ -44,3 +47,4 @@ export const categorias = [
     slug: "outros",
   },
 ];
+

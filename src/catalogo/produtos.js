@@ -18,6 +18,9 @@
  * =====================================================
  */
 
+// BASE_URL é necessário para o site funcionar no GitHub Pages
+const BASE = import.meta.env.BASE_URL;
+
 export const produtos = [
   {
     id: 1,
@@ -35,7 +38,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM (coloque o arquivo em public/images/produtos/)
-    imagem: "/images/produtos/cama-box-casal.jpg",
+    imagem: `${BASE}images/produtos/cama-box-casal.jpg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -56,7 +59,7 @@ export const produtos = [
     categoria: "Sofás",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/sofa-retratil.png",
+    imagem: `${BASE}images/produtos/sofa-retratil.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -77,7 +80,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/conj-cama-box.png",
+    imagem: `${BASE}images/produtos/conj-cama-box.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -98,7 +101,7 @@ export const produtos = [
     categoria: "Cabeceiras",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/cabeceira1.png",
+    imagem: `${BASE}images/produtos/cabeceira1.png`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: false,
@@ -119,7 +122,7 @@ export const produtos = [
     categoria: "Colchões",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/colchao-solteiro.svg",
+    imagem: `${BASE}images/produtos/colchao-solteiro.svg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: false,
@@ -140,9 +143,10 @@ export const produtos = [
     categoria: "Sofás",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/sofa-canto.svg",
+    imagem: `${BASE}images/produtos/sofa-canto.svg`,
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
   },
 ];
+

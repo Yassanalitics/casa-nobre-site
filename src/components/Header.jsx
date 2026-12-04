@@ -27,10 +27,11 @@ export default function Header() {
         {/* Logo */}
         <Link to="/" className="header-logo" onClick={fecharMenu}>
           <img
-            src="/images/logo-casa-nobre.png"
+            src={`${import.meta.env.BASE_URL}images/logo-casa-nobre.png`}
             alt={loja.nomeComercial}
             className="logo-img"
           />
+
         </Link>
 
         {/* Botão hamburger (mobile) */}
