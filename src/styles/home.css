@@ -90,9 +90,10 @@
 }
 
 .categoria-imagem img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  width: 150px;   /* <-- MUDE AQUI: largura da imagem */
+  height: 150px;  /* <-- MUDE AQUI: altura da imagem */
+
+  object-fit: contain;
 }
 
 .categoria-placeholder {

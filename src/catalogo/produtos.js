@@ -47,16 +47,16 @@ export const produtos = [
     nome: "Sofá Retrátil e Reclinável",
 
     // DESCRIÇÃO DO PRODUTO
-    descricao: "Sofá 3 lugares com assento retrátil e encosto reclinável. Tecido suede, estrutura reforçada e design moderno.",
+    descricao: "Sofá com assento retrátil e encosto reclinável. 03 módulos com sistema de molas no assento. De R$ 4.299 por R$ 2.999 avista ou 12x249.90 no cartão sem juros.",
 
     // PREÇO DO PRODUTO
-    preco: 2499.90,
+    preco: 2999.90,
 
     // CATEGORIA DO PRODUTO
     categoria: "Sofás",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/sofa-retratil.svg",
+    imagem: "/images/produtos/sofa-retratil.png",
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -65,19 +65,19 @@ export const produtos = [
     id: 3,
 
     // NOME DO PRODUTO
-    nome: "Poltrona Reclinável Confort",
+    nome: "Conjunto box casal molas ensacadas",
 
     // DESCRIÇÃO DO PRODUTO
-    descricao: "Poltrona reclinável com apoio para os pés, estofado macio e acabamento sofisticado. Perfeita para leitura ou descanso.",
+    descricao: "Conjunto box casal molas ensacadas, de R$ 1.999 por 999.90 avista ou parcelado 12x99.90 no cartão",
 
     // PREÇO DO PRODUTO
-    preco: 899.90,
+    preco: 999.90,
 
     // CATEGORIA DO PRODUTO
-    categoria: "Poltronas",
+    categoria: "Colchões",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/poltrona-reclinavel.svg",
+    imagem: "/images/produtos/conj-cama-box.png",
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: true,
@@ -98,7 +98,7 @@ export const produtos = [
     categoria: "Cabeceiras",
 
     // CAMINHO DA IMAGEM
-    imagem: "/images/produtos/cabeceira-estofada.svg",
+    imagem: "/images/produtos/cabeceira1.png",
 
     // PRODUTO EM DESTAQUE NA HOME?
     destaque: false,

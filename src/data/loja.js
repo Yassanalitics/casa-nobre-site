@@ -16,33 +16,32 @@ export const loja = {
   nomeComercial: "Casa Nobre Colchões & Estofados",
 
   // Slogan / frase de destaque
-  slogan: "Conforto, elegância e qualidade para o seu lar",
+  slogan: "Conforto, elegância e qualidade para o seu lar.",
 
   // Endereço completo
   // ATENÇÃO: Substitua pelos dados reais da loja
-  endereco: {
-    rua: "Rua Exemplo, 123",           // <-- ALTERE AQUI
-    bairro: "Centro",                  // <-- ALTERE AQUI
-    cidade: "Sua Cidade",              // <-- ALTERE AQUI
-    estado: "UF",                      // <-- ALTERE AQUI
-    cep: "00000-000",                  // <-- ALTERE AQUI
+  endereco: {          
+    bairro: "Sol Nascente",                  // <-- ALTERE AQUI
+    cidade: "Ceilândia",              // <-- ALTERE AQUI
+    estado: "DF",                      // <-- ALTERE AQUI
+    cep: "72236-800",                  // <-- ALTERE AQUI
   },
 
   // Telefone para contato (exibição)
   // Formato livre: (00) 00000-0000
-  telefone: "(00) 00000-0000",         // <-- ALTERE AQUI
+  telefone: "(61) 2017-5805",         // <-- ALTERE AQUI
 
   // WhatsApp - SOMENTE NÚMEROS, com código do país e DDD
   // Exemplo Brasil: 5511999999999
   // Este número é usado no link do WhatsApp
-  whatsapp: "5500000000000",           // <-- ALTERE AQUI (só números)
+  whatsapp: "556120175805",           // <-- ALTERE AQUI (só números)
 
   // Instagram (sem @)
-  instagram: "casanobre",              // <-- ALTERE AQUI
+  instagram: "casa_nobre_colchoes",              // <-- ALTERE AQUI
 
   // Horário de funcionamento
   horario: "Segunda a Sexta: 9h às 18h | Sábado: 9h às 13h", // <-- ALTERE AQUI
 
   // E-mail (opcional)
-  email: "contato@casanobre.com.br",   // <-- ALTERE AQUI
+  email: "casanobrecolchoesestofados12@gmail.com",   // <-- ALTERE AQUI
 };
