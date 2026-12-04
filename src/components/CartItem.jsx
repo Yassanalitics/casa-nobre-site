@@ -21,9 +21,8 @@ export default function CartItem({ item }) {
           src={produto.imagem}
           alt={produto.nome}
           onError={(e) => {
-            e.target.src = `${import.meta.env.BASE_URL}images/produtos/placeholder.svg`;
+            e.target.src = `${import.meta.env.BASE_URL}/images/produtos/placeholder.svg`;
           }}
-
         />
       </div>
 
